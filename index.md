@@ -4,7 +4,7 @@
 
 ## 1\. Introduction
 
-This Privacy Policy applies to **Wordtex**, developed and published by Robert Kaminski.
+This Privacy Policy applies to **Wordtex**.
 
 Wordtex respects your privacy. The game does not collect, store, transmit, or share any personal information or user data.
 
@@ -30,6 +30,8 @@ Specifically, the game does not:
 
 Any gameplay progress or settings saved by the game are stored locally on your device and are not transmitted to the developer or any third party.
 
+You can delete this data at any time by uninstalling Wordtex or by clearing the app's data in your device settings. Because the developer never receives this data, there is no data held by the developer to delete.
+
 
 
 ## 4\. Third-Party Services
@@ -42,13 +44,13 @@ App distribution platforms, such as Apple's App Store or Google Play, may indepe
 
 ## 5\. Children's Privacy
 
-Because Wordtex does not collect personal information, it does not knowingly collect personal information from children or adults.
+Wordtex does not collect personal information from anyone, including children under the age of 13. Because no data is collected, no personal information from children is gathered, stored, or shared.
 
 
 
-## 6\. Changes to This Privacy Policy
+## 6\. Changes to This Policy
 
-This Privacy Policy may be updated periodically. Any changes will be reflected on this page, along with an updated effective date.
+If this Privacy Policy is updated, the revised version will be posted on this page with a new effective date.
 
 
 
@@ -56,8 +58,8 @@ This Privacy Policy may be updated periodically. Any changes will be reflected o
 
 If you have questions regarding this Privacy Policy, you can contact:
 
-**Developer:** Robert Kaminski
-**Email:** monkeymagnate@gmail.com
+* **Developer:** Robert Kaminski
+* **Email:** monkeymagnate@gmail.com
 
 
 
